@@ -1207,7 +1207,7 @@ body[data-view="ticket"] #panelWallet{ display:none; }
         <div class="lock-row" id="clubLockRow" hidden>
           <span class="lock-tag">固定</span>
           <b id="clubCnView">垂耳兔俱乐部</b>
-          <i id="clubEnView">LOP EARED · CLUB</i>
+          <i id="clubEnView">Tu Club</i>
         </div>
         <div class="field">
           <label for="slogan">标语<span class="hint">店名下方那行小字</span></label>
@@ -4773,7 +4773,7 @@ try { exports.GifWriter = GifWriter; exports.GifReader = GifReader } catch(e) {}
 
   /* ---------- 俱乐部列表 ---------- */
   var CLUBS = [
-    { cn: '垂耳兔俱乐部', en: 'LOP EARED · CLUB' }
+    { cn: '垂耳兔俱乐部', en: 'Tu Club' }
   ];
   function buildClubPick() {
     var wrap = $('#clubPickWrap'), lock = $('#clubLockRow'), sel = $('#clubPick');
@@ -4795,7 +4795,7 @@ try { exports.GifWriter = GifWriter; exports.GifReader = GifReader } catch(e) {}
     sel.value = state.clubCn;
   }
   var DEFAULTS = {
-    clubEn: 'LOP EARED · CLUB',
+    clubEn: 'Tu Club',
     clubCn: '垂耳兔俱乐部',
     when: toLocalInput(new Date()),
     cur: '¥',
